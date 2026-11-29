@@ -1,69 +1,109 @@
+
 <div align="center">
 
-  <!-- Header Banner -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=180&section=header" width="100%" alt="Header Wave" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=190&section=header" width="100%" alt="Header" />
 
-  <!-- Animated Typewriter Header -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1200&color=38BDF8&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Aditya+Ranjan+Sinha;Computer+Science+Student+at+DSCE%2C+Bangalore;Frontend+Developer+%7C+C%2B%2B+%26+DSA+Learner;Building+Practical%2C+Real-World+Software;Aspiring+Software+Engineer" alt="Typing SVG" />
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&pause=1200&color=60A5FA&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+Aditya+Ranjan+Sinha;Computer+Science+Student+at+DSCE;Frontend+Development+%7C+C%2B%2B+%26+DSA;Building+Projects+and+Learning+Every+Day;Aspiring+Software+Engineer" alt="Typing SVG" />
+</a>
+
+<p>
+  <i>Building, learning, and improving one project at a time.</i>
+</p>
+
+<p>
+  <a href="https://github.com/adityaranjan05">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
+  <a href="https://linkedin.com/in/adityaranjansinha">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:aditya.ranjan.cs@gmail.com">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
-  <p align="center">
-    <i>Building, learning, and improving one project at a time.</i>
-  </p>
-
-  <!-- Profile Views Counter -->
-  <p align="center">
-    <img src="https://komarev.com/ghpvc/?username=adityaranjan05&label=Profile+Views&color=3b82f6&style=for-the-badge" alt="Profile Views" />
-  </p>
-
-  <!-- Connect Links -->
-  <p align="center">
-    <a href="https://github.com/adityaranjan05">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <a href="https://linkedin.com/in/adityaranjansinha">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:aditya.ranjan.cs@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-    </a>
-  </p>
+<img src="https://komarev.com/ghpvc/?username=adityaranjan05&label=Profile+Views&color=2563eb&style=flat-square" alt="Profile Views"/>
 
 </div>
 
 ---
 
-### About Me
+## About Me
 
-Computer Science student at **Dayananda Sagar College of Engineering (DSCE), Bangalore**, focused on software development, algorithmic problem-solving, and building practical applications.
+I'm a Computer Science Engineering student at **Dayananda Sagar College of Engineering (DSCE), Bangalore**, aspiring to become a Software Engineer.
 
-- Developing responsive, performant web applications using HTML, CSS, JavaScript, React, and REST APIs.
-- Strengthening core computer science foundations through Data Structures & Algorithms in C++.
-- Exploring modern frontend architectures, clean code practices, and scalable component design.
-- Translating technical concepts into practical, deployable software solutions.
-- Actively working toward a career in software engineering and real-world system design.
+I enjoy learning how technology works, solving problems, and turning ideas into practical applications.
+
+- Currently learning Frontend Development with React.
+- Practicing Data Structures and Algorithms using C++.
+- Building projects to strengthen my development skills.
+- Planning to expand into Backend Development and Full-Stack Engineering.
+- Interested in hackathons, teamwork, and open-source contributions.
+- Working towards becoming a well-rounded Software Engineer.
 
 ---
 
-### Tech Stack
+## Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,html,css,js,react,tailwind,nodejs,git,github,vscode,vercel&theme=dark" alt="Tech Stack Icons" />
+
+### Languages & Frontend
+
+<img src="https://skillicons.dev/icons?i=cpp,html,css,js,react,tailwind" alt="Languages and Frontend"/>
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" alt="Tools and Platforms"/>
+
 </div>
 
 ---
 
-### Featured Projects
+## Featured Projects
+
+A few things I've built while learning and exploring software development.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-#### Personal Portfolio
-A responsive developer portfolio built with React and Tailwind CSS to showcase projects, technical competencies, and development experience.
+### FilmOrae
 
-**Stack:**  
+A movie and TV show discovery platform powered by the TMDB API.
+
+- Discover movies and TV shows.
+- Browse trending titles and genres.
+- Explore detailed information, cast, and trailers.
+- Explore TV seasons and episodes.
+- Filter and sort content.
+
+**Tech Stack**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
+![TMDB](https://img.shields.io/badge/TMDB-01B4E4?style=flat-square&logo=themoviedatabase&logoColor=white)
+
+[Live Demo](https://filmorae.vercel.app/)
+·
+[Source Code](https://github.com/adityaranjan05/FilmOrae)
+
+</td>
+<td width="50%" valign="top">
+
+### Personal Portfolio
+
+A responsive personal portfolio built to showcase my projects, skills, and development journey.
+
+- Responsive portfolio showcasing my projects and development journey.
+- Built reusable React components for different sections.
+- Designed a dark-themed interface with custom styling.
+- Implemented smooth navigation and responsive layouts.
+- Deployed using Vercel.
+
+**Tech Stack**
+
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Tailwind](https://img.shields.io/badge/Tailwind-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -71,22 +111,8 @@ A responsive developer portfolio built with React and Tailwind CSS to showcase p
 <br/>
 
 [Live Demo](https://adityaranjansinha.vercel.app/)
-
-</td>
-
-<td width="50%" valign="top">
-
-#### Air Quality Dashboard
-A real-time environmental monitoring dashboard delivering AQI readings, weather telemetry, pollutant distribution, and interactive visual charts.
-
-**Stack:**  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![APIs](https://img.shields.io/badge/REST_APIs-005571?style=flat-square&logo=fastapi&logoColor=white)
-![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
-
-<br/>
-
-[Live Demo](https://air-quality-dashboard-omega.vercel.app/)
+·
+[Source Code](https://github.com/adityaranjan05/Portfolio-Website)
 
 </td>
 </tr>
@@ -94,26 +120,71 @@ A real-time environmental monitoring dashboard delivering AQI readings, weather 
 <tr>
 <td width="50%" valign="top">
 
-#### Task Management Application
-A task management application featuring task categorization, status toggles, query filtering, and persistent client-side storage.
+### Air Quality Dashboard
 
-**Stack:**  
+An environmental monitoring dashboard displaying air quality information, pollutant data, and interactive visualizations.
+
+- Displays air quality information and pollutant measurements.
+- Visualizes environmental data through interactive charts.
+- Uses Leaflet and OpenStreetMap for geographical visualization.
+- Integrates external APIs to retrieve environmental information.
+- Presents air quality data through an accessible dashboard.
+
+**Tech Stack**
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=flat-square&logo=chartdotjs&logoColor=white)
+![Leaflet](https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white)
+
+<br/>
+
+[Live Demo](https://air-quality-dashboard-omega.vercel.app/)
+·
+[Source Code](https://github.com/adityaranjan05/Air_Quality_Dashboard)
+
+</td>
+<td width="50%" valign="top">
+
+### Task Management Application
+
+A task management application with task categorization, status updates, filtering, and browser-based data persistence.
+
+- Create and organize tasks in a simple interface.
+- Categorize tasks for better organization.
+- Update task status and track completion.
+- Filter tasks to find specific items.
+- Uses browser Local Storage to persist task data.
+
+**Tech Stack**
+
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Storage](https://img.shields.io/badge/Local_Storage-4E5D6C?style=flat-square)
+![LocalStorage](https://img.shields.io/badge/Local_Storage-4E5D6C?style=flat-square)
 
 <br/>
 
 [Source Code](https://github.com/adityaranjan05/Basic-React-Projects/tree/main/03_To-Do_App/)
 
 </td>
+</tr>
 
+<tr>
 <td width="50%" valign="top">
 
-#### GitHub Profile Finder
-A GitHub profile search application that interfaces with the GitHub REST API to surface profile telemetry, repository distributions, and account metrics.
+### GitHub Profile Finder
 
-**Stack:**  
+A web application that uses the GitHub REST API to search GitHub users and display their profile and repository information.
+
+- Search for GitHub users by their username.
+- Fetch profile information using the GitHub REST API.
+- Display public repository information.
+- Present GitHub account statistics in an organized interface.
+- Provides a simple way to explore GitHub profiles.
+
+**Tech Stack**
+
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![GitHub API](https://img.shields.io/badge/GitHub_API-181717?style=flat-square&logo=github&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
@@ -123,54 +194,67 @@ A GitHub profile search application that interfaces with the GitHub REST API to 
 [Live Demo](https://github-profile-search-app-mu.vercel.app/)
 
 </td>
+<td width="50%" valign="top">
+
+### 🚧 More Coming Soon
+
+I'm continuously working on new projects to explore different areas of software development.
+
+Stay tuned for more!
+
+</td>
 </tr>
 </table>
 
 ---
 
-### Currently Learning
-
-<p align="center">
-
-`C++` &nbsp; &bull; &nbsp; `Data Structures & Algorithms` &nbsp; &bull; &nbsp; `React` &nbsp; &bull; &nbsp; `Node.js`
-
-</p>
-
-Focused on strengthening core problem-solving intuition with DSA while expanding capabilities across frontend systems and backend services.
-
----
-
-### GitHub Stats & Charts
+## Currently Learning
 
 <div align="center">
 
-  <!-- Summary Cards -->
+<img src="https://skillicons.dev/icons?i=cpp,react,js" alt="Currently Learning"/>
 
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adityaranjan05&theme=tokyonight" alt="GitHub Profile Summary Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adityaranjan05&theme=tokyonight" alt="Repos per Language" />
+<br/><br/>
 
-  <br/><br/>
+`C++` &nbsp; • &nbsp; `Data Structures & Algorithms` &nbsp; • &nbsp; `React` &nbsp; • &nbsp; `Frontend Development`
 
-  <!-- Streak Stats -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityaranjan05&theme=tokyonight" alt="GitHub Streak Stats" />
+</div>
 
-  <br/><br/>
+I'm focused on improving my problem-solving abilities, understanding frontend development more deeply, and gradually expanding towards full-stack development.
 
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=adityaranjan05&theme=tokyonight" alt="GitHub Stats"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=adityaranjan05&theme=tokyonight" alt="Most Used Languages"/>
+
+<br/><br/>
+
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=adityaranjan05&theme=tokyonight" alt="GitHub Streak"/>
 
 </div>
 
 ---
 
-### GitHub Trophies
+## Let's Connect
+
+I'm always interested in meeting people who enjoy building things, exchanging ideas, and learning together.
 
 <div align="center">
-  <img src="https://github-trophies.vercel.app/?username=adityaranjan05&theme=tokyonight" alt="GitHub Trophies" />
-</div>
 
----
+<a href="https://github.com/adityaranjan05">GitHub</a>
+&nbsp; • &nbsp;
+<a href="https://linkedin.com/in/adityaranjansinha">LinkedIn</a>
+&nbsp; • &nbsp;
+<a href="mailto:aditya.ranjan.cs@gmail.com">Email</a>
 
-<div align="center">
-  <p><i>Keep learning. Keep building. Keep moving forward.</i></p>
-  <!-- Cohesive Footer Wave -->
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:3b82f6&height=120&section=footer" width="100%" alt="Footer Wave" />
+<br/><br/>
+
+<i>Keep learning. Keep building. Keep moving forward.</i>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:2563eb&height=110&section=footer" width="100%" alt="Footer"/>
+
 </div>
