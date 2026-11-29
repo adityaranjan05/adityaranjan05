@@ -238,7 +238,7 @@
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=adityaranjan05&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=FFFFFF&area=true&area_color=4C1D95&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity"/>
 
-<br/><br/>
+<br/>
 
 <img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adityaranjan05&theme=tokyonight" alt="Contribution Graph"/>
 
@@ -277,7 +277,12 @@
 
 <div align="center">
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev Quote"/>
+<img
+  src="https://quotes-github-readme.vercel.app/api?theme=tokyonight"
+  alt="Dev Quote"
+  width="300"
+  height="300"
+/>
 
 </div>
 
@@ -304,7 +309,7 @@
   <img src="https://img.shields.io/badge/Email-5B21B6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-<br/><br/>
+<br/>
 
 > *"Keep learning. Keep building. Keep moving forward."*
 
