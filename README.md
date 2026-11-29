@@ -216,7 +216,7 @@
   <img
     src="https://trophy.ryglcloud.net/?username=adityaranjan05&theme=darkhub&no-frame=true&column=6"
     alt="GitHub Profile Trophies"
-    width="75%"
+    width="80%"
   />
 </div>
 
@@ -240,7 +240,7 @@
 
 <br/><br/>
 
-<img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adityaranjan05&theme=tokyonight" alt="Contribution Graph"/>
+<img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adityaranjan05&theme=tokyonight" alt="Contribution Graph"/>
 
 </div>
 
