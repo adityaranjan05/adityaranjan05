@@ -8,13 +8,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Hi+there,+I'm+Aditya;CSE+Student+%40+DSCE,+Bangalore;Frontend+Dev+%7C+C%2B%2B+%26+DSA;Building+Projects,+Learning+Every+Day;Aspiring+Software+Engineer" alt="Typing SVG"/>
 </a>
 
-<br/><br/>
+<br/>
 
 <img src="https://komarev.com/ghpvc/?username=adityaranjan05&label=Profile+Views&color=7C3AED&style=for-the-badge" alt="Profile Views"/>
 &nbsp;
 <img src="https://img.shields.io/github/followers/adityaranjan05?label=Followers&style=for-the-badge&color=7C3AED&labelColor=1E1B4B" alt="Followers"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/adityaranjan05">
   <img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
@@ -48,27 +48,20 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,100:4C1D95&height=2" width="100%" alt="Section Divider"/>
 
+
 ## Tech Stack
 
 <div align="center">
 
-**Languages & Frontend**
+### Languages & Frontend
 
-<img src="https://img.shields.io/badge/C%2B%2B-312E81?style=for-the-badge&logo=cplusplus&logoColor=C4B5FD"/>
-<img src="https://img.shields.io/badge/HTML5-4C1D95?style=for-the-badge&logo=html5&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/CSS3-5B21B6?style=for-the-badge&logo=css3&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/JavaScript-6D28D9?style=for-the-badge&logo=javascript&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/React-312E81?style=for-the-badge&logo=react&logoColor=C4B5FD"/>
-<img src="https://img.shields.io/badge/Tailwind-4C1D95?style=for-the-badge&logo=tailwindcss&logoColor=FFFFFF"/>
+<img src="https://skillicons.dev/icons?i=cpp,html,css,js,react,tailwind&theme=dark&perline=8" width="420" />
 
 <br/><br/>
 
-**Tools & Platforms**
+### Tools & Platforms
 
-<img src="https://img.shields.io/badge/Git-312E81?style=for-the-badge&logo=git&logoColor=C4B5FD"/>
-<img src="https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/VS_Code-5B21B6?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF"/>
-<img src="https://img.shields.io/badge/Vercel-1E1B4B?style=for-the-badge&logo=vercel&logoColor=FFFFFF"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,postman,figma&theme=dark&perline=8" width="420" />
 
 </div>
 
@@ -220,9 +213,11 @@
 ## GitHub Trophies
 
 <div align="center">
-
-<img width="100%" src="https://github-profile-trophy.vercel.app/?username=adityaranjan05&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&row=1&column=7" alt="GitHub Trophies"/>
-
+  <img
+    src="https://trophy.ryglcloud.net/?username=adityaranjan05&theme=darkhub&no-frame=true&column=6"
+    alt="GitHub Profile Trophies"
+    width="75%"
+  />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,100:4C1D95&height=2" width="100%" alt="Section Divider"/>
@@ -235,17 +230,17 @@
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=adityaranjan05&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C4B5FD" alt="Top Languages"/>
 
-<br/><br/>
+<br/>
 
 <img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=adityaranjan05&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=A78BFA&currStreakLabel=C4B5FD&sideLabels=A78BFA&currStreakNum=DDD6FE&sideNums=DDD6FE&dates=6B7280" alt="GitHub Streak"/>
 
-<br/><br/>
+<br/>
 
 <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=adityaranjan05&bg_color=0D1117&color=C4B5FD&line=8B5CF6&point=FFFFFF&area=true&area_color=4C1D95&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub Contribution Activity"/>
 
 <br/><br/>
 
-<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adityaranjan05&theme=tokyonight" alt="Contribution Graph"/>
+<img width="70%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=adityaranjan05&theme=tokyonight" alt="Contribution Graph"/>
 
 </div>
 
