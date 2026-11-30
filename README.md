@@ -77,19 +77,14 @@
 
 <p>Movie and TV show discovery platform powered by the TMDB API.</p>
 
-- Discover trending movies and TV shows
-- Browse by genre, cast, and trailers
-- Explore TV seasons and episodes
-- Filter, sort, and search content
-
-<strong>Stack:</strong><br/><br/>
+<strong>Stack:</strong><br/>
 
 <img src="https://img.shields.io/badge/React-312E81?style=flat-square&logo=react&logoColor=C4B5FD"/>
 <img src="https://img.shields.io/badge/JavaScript-4C1D95?style=flat-square&logo=javascript&logoColor=DDD6FE"/>
 <img src="https://img.shields.io/badge/Tailwind-5B21B6?style=flat-square&logo=tailwind-css&logoColor=DDD6FE"/>
 <img src="https://img.shields.io/badge/TMDB-6D28D9?style=flat-square&logo=themoviedatabase&logoColor=white"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://filmorae.vercel.app/">Live Demo</a> ·
 <a href="https://github.com/adityaranjan05/FilmOrae">Source Code</a>
@@ -101,18 +96,13 @@
 
 <p>Responsive dark-themed portfolio showcasing my work.</p>
 
-- Reusable React component architecture
-- Dark-themed UI with custom styling
-- Responsive layout
-- Navigation across portfolio sections
-
-<strong>Stack:</strong><br/><br/>
+<strong>Stack:</strong><br/>
 
 <img src="https://img.shields.io/badge/React-312E81?style=flat-square&logo=react&logoColor=C4B5FD"/>
 <img src="https://img.shields.io/badge/Tailwind-5B21B6?style=flat-square&logo=tailwind-css&logoColor=DDD6FE"/>
 <img src="https://img.shields.io/badge/JavaScript-4C1D95?style=flat-square&logo=javascript&logoColor=DDD6FE"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://adityaranjansinha.vercel.app/">Live Demo</a> ·
 <a href="https://github.com/adityaranjan05/Portfolio-Website">Source Code</a>
@@ -127,12 +117,7 @@
 
 <p>Environmental monitoring dashboard with interactive maps and charts.</p>
 
-- Visualize pollutant data with interactive charts
-- Geographical view via Leaflet and OpenStreetMap
-- External API integration
-- Clean dashboard layout
-
-<strong>Stack:</strong><br/><br/>
+<strong>Stack:</strong><br/>
 
 <img src="https://img.shields.io/badge/HTML-5B21B6?style=flat-square&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS-6D28D9?style=flat-square&logo=css3&logoColor=white"/>
@@ -140,7 +125,7 @@
 <img src="https://img.shields.io/badge/Chart.js-5B21B6?style=flat-square&logo=chartdotjs&logoColor=white"/>
 <img src="https://img.shields.io/badge/Leaflet-312E81?style=flat-square&logo=leaflet&logoColor=DDD6FE"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://air-quality-dashboard-omega.vercel.app/">Live Demo</a> ·
 <a href="https://github.com/adityaranjan05/Air_Quality_Dashboard">Source Code</a>
@@ -152,18 +137,13 @@
 
 <p>React task manager with persistence and filtering.</p>
 
-- Create and organize tasks
-- Categorize and track task completion
-- Filter tasks by status and category
-- Browser Local Storage persistence
-
-<strong>Stack:</strong><br/><br/>
+<strong>Stack:</strong><br/>
 
 <img src="https://img.shields.io/badge/React-312E81?style=flat-square&logo=react&logoColor=C4B5FD"/>
 <img src="https://img.shields.io/badge/JavaScript-4C1D95?style=flat-square&logo=javascript&logoColor=DDD6FE"/>
 <img src="https://img.shields.io/badge/LocalStorage-5B21B6?style=flat-square"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://github.com/adityaranjan05/Basic-React-Projects/tree/main/03_To-Do_App/">Source Code</a>
 
@@ -177,18 +157,13 @@
 
 <p>Search GitHub users and explore their profiles and repositories.</p>
 
-- Search GitHub users by username
-- Display public repositories and account stats
-- Organized profile view
-- GitHub REST API integration
-
-<strong>Stack:</strong><br/><br/>
+<strong>Stack:</strong><br/>
 
 <img src="https://img.shields.io/badge/JavaScript-4C1D95?style=flat-square&logo=javascript&logoColor=DDD6FE"/>
 <img src="https://img.shields.io/badge/GitHub_API-312E81?style=flat-square&logo=github&logoColor=DDD6FE"/>
 <img src="https://img.shields.io/badge/CSS3-5B21B6?style=flat-square&logo=css3&logoColor=FFFFFF"/>
 
-<br/><br/>
+<br/>
 
 <a href="https://github-profile-search-app-mu.vercel.app/">Live Demo</a>
 
@@ -246,7 +221,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,100:4C1D95&height=2" width="100%" alt="Section Divider"/>
 
-## Contribution Snake
+<!-- ## Contribution Snake
 
 <div align="center">
   <picture>
@@ -261,6 +236,7 @@
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,100:4C1D95&height=2" width="100%" alt="Section Divider"/>
+-->
 
 ## Currently Learning
 
@@ -273,7 +249,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,100:4C1D95&height=2" width="100%" alt="Section Divider"/>
 
-## Dev Quote
+<!-- ## Dev Quote
 
 <div align="center">
 
@@ -285,8 +261,7 @@
 />
 
 </div>
-
----
+-->
 
 <div align="center">
 
