@@ -1,3 +1,4 @@
+
 name: Generate GitHub Profile Cards
 
 on:
@@ -22,7 +23,11 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: adityaranjan05
           cards: overview,languages,contributions
+          layout: split
           output-dir: assets
           themes: dark
           palette: purple
+          font: Roboto
+          mono-font: Roboto Mono
+          language-limit: 5
           commit: true
