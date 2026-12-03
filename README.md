@@ -17,6 +17,9 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](https://www.linkedin.com/in/adityaranjansinha/)
 [![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=9D4EDD)](https://github.com/adityaranjan05)
 [![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00E5FF)](mailto:aditya.ranjan.cs@gmail.com)
+[![LeetCode](https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/adityaranjan05/)
+<img src="https://komarev.com/ghpvc/?username=adityaranjan05&label=PROFILE+VIEWS&color=9D4EDD&style=for-the-badge" alt="Profile Views" />
+
 
 </div>
 
@@ -159,8 +162,6 @@ A web application that searches GitHub users and displays profile information us
   />
 </p>
 
-<br/>
-
 <h2 align="center">Top Languages</h2>
 
 <p align="center">
@@ -170,8 +171,6 @@ A web application that searches GitHub users and displays profile information us
     alt="Top Languages"
   />
 </p>
-
-<br/>
 
 <h2 align="center">Contribution Activity</h2>
 
