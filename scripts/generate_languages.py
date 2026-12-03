@@ -96,7 +96,7 @@ parts = [
 ]
 
 for index, (name, data) in enumerate(ranked):
-    y = 76 + index * 43
+    y = TOP_PADDING + index * ROW_HEIGHT
     percent = data["bytes"] / total * 100
     color = xml.escape(data["color"])
     safe_name = xml.escape(name)
@@ -107,10 +107,10 @@ for index, (name, data) in enumerate(ranked):
         f'<text x="{WIDTH-28}" y="{y}" text-anchor="end" '
         f'fill="#8B949E" font-size="13" font-family="monospace">'
         f'{percent:.1f}%</text>',
-        f'<rect x="28" y="{y+10}" width="{WIDTH-56}" height="7" '
+        f'<rect x="28" y="{y+12}" width="{WIDTH-56}" height="10" '
         'rx="3.5" fill="#30363D"/>',
         f'<rect x="28" y="{y+10}" '
-        f'width="{(WIDTH-56)*percent/100:.2f}" height="7" '
+        f'width="{(WIDTH-56)*percent/100:.2f}" height="10" '
         f'rx="3.5" fill="{color}"/>'
     ])
 
