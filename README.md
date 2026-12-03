@@ -154,7 +154,7 @@ A web application that searches GitHub users and displays profile information us
 <p align="center">
   <img
     src="./assets/overview.dark.svg"
-    width="75%"
+    width="100%"
     alt="GitHub Overview"
   />
 </p>
