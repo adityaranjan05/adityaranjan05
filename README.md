@@ -154,7 +154,7 @@ A web application that searches GitHub users and displays profile information us
 <p align="center">
   <img
     src="./assets/overview.dark.svg"
-    width="100%"
+    width="75%"
     alt="GitHub Overview"
   />
 </p>
@@ -166,7 +166,7 @@ A web application that searches GitHub users and displays profile information us
 <p align="center">
   <img
     src="./assets/languages.dark.svg"
-    width="100%"
+    width="75%"
     alt="Top Languages"
   />
 </p>
