@@ -166,7 +166,7 @@ A web application that searches GitHub users and displays profile information us
 <p align="center">
   <img
     src="./assets/languages.dark.svg"
-    width="75%"
+    width="80%"
     alt="Top Languages"
   />
 </p>
