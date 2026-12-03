@@ -149,23 +149,24 @@ A web application that searches GitHub users and displays profile information us
 
 ## `> github_analytics`
 
-<table>
-  <tr>
-    <td width="50%">
-      <img src="./assets/overview.dark.svg" width="100%" alt="GitHub Stats"/>
-    </td>
-    <td width="50%">
-      <img src="https://raw.githubusercontent.com/adityaranjan05/adityaranjan05/main/assets/languages.dark.svg?v=2"
-           width="100%" alt="Top Languages"/>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <img src="./assets/momentum.dark.svg"
-           width="100%" alt="Weekly Contribution Activity"/>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td width="50%" align="center">
+        <img src="./assets/overview.dark.svg" width="100%" alt="GitHub Stats"/>
+      </td>
+      <td width="50%" align="center">
+        <img
+          src="https://raw.githubusercontent.com/adityaranjan05/adityaranjan05/main/assets/languages.dark.svg?v=2"
+          width="100%"
+          alt="Top Languages"
+        />
+      </td>
+    </tr>
+  </table>
+
+  <img src="./assets/momentum.dark.svg" width="100%" alt="Weekly Contribution Activity"/>
+</div>
 
 ---
 
