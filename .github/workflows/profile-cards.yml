@@ -17,17 +17,34 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: Generate profile cards
+      - name: Generate Overview and Momentum
         uses: seijikohara/profile-cards-action@v1
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           username: adityaranjan05
-          cards: overview,languages,contributions
-          layout: split
+          cards: overview,momentum
           output-dir: assets
           themes: dark
           palette: purple
-          font: Roboto
-          mono-font: Roboto Mono
-          language-limit: 5
-          commit: true
+          commit: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.x"
+
+      - name: Generate custom Languages card
+        run: python scripts/generate_languages.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: adityaranjan05
+
+      - name: Commit generated cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/
+          git diff --cached --quiet || (
+            git commit -m "chore: update profile cards [skip ci]" &&
+            git push
+          )
