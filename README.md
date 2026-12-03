@@ -153,7 +153,9 @@ A web application that searches GitHub users and displays profile information us
 
 <img src="./assets/overview.dark.svg" width="85%" alt="GitHub Stats"/>
 
-<img src="./assets/languages.dark.svg" width="70%" alt="Top Languages"/>
+<img src="./assets/languages.dark.svg"
+     width="85%"
+     alt="Languages"/>
 
 </div>
 
@@ -166,7 +168,9 @@ A web application that searches GitHub users and displays profile information us
 
 <div align="center">
 
-<img src="./assets/contributions.dark.svg" width="100%" alt="Contribution Graph"/>
+<img src="./assets/momentum.dark.svg"
+     width="100%"
+     alt="Weekly Contribution Activity"/>
 
 </div>
 
