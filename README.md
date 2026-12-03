@@ -151,9 +151,9 @@ A web application that searches GitHub users and displays profile information us
 
 <div align="center">
 
-<img src="https://YOUR-VERCEL-DOMAIN.vercel.app/api?username=adityaranjan05&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&hide_border=true&bg_color=0D1117&title_color=00E5FF&icon_color=9D4EDD&text_color=C9D1D9" width="85%" alt="GitHub Stats"/>
+<img src="./assets/overview.dark.svg" width="85%" alt="GitHub Stats"/>
 
-<img src="https://YOUR-VERCEL-DOMAIN.vercel.app/api/top-langs/?username=adityaranjan05&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=00E5FF&text_color=C9D1D9" width="70%" alt="Top Languages"/>
+<img src="./assets/languages.dark.svg" width="70%" alt="Top Languages"/>
 
 </div>
 
@@ -166,7 +166,7 @@ A web application that searches GitHub users and displays profile information us
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=adityaranjan05&bg_color=0D1117&color=00E5FF&line=9D4EDD&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
+<img src="./assets/contributions.dark.svg" width="100%" alt="Contribution Graph"/>
 
 </div>
 
