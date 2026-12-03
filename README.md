@@ -149,26 +149,27 @@ A web application that searches GitHub users and displays profile information us
 
 ## `> github_analytics`
 
-<h2 align="center">GitHub Statistics</h2>
+<h2 align="center">GitHub Overview</h2>
 
-<table width="100%">
-  <tr>
-    <td width="50%" align="center" valign="middle">
-      <img
-        src="./assets/overview.dark.svg"
-        width="100%"
-        alt="GitHub Overview"
-      />
-    </td>
-    <td width="50%" align="center" valign="middle">
-      <img
-        src="./assets/languages.dark.svg"
-        width="100%"
-        alt="Top Languages"
-      />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img
+    src="./assets/overview.dark.svg"
+    width="100%"
+    alt="GitHub Overview"
+  />
+</p>
+
+<br/>
+
+<h2 align="center">Top Languages</h2>
+
+<p align="center">
+  <img
+    src="./assets/languages.dark.svg"
+    width="100%"
+    alt="Top Languages"
+  />
+</p>
 
 <br/>
 
