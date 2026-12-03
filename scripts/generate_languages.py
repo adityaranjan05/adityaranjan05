@@ -78,7 +78,11 @@ if total == 0:
     raise RuntimeError("No public repository language data was found.")
 
 WIDTH = 846
-HEIGHT = 90 + len(ranked) * 43
+ROW_HEIGHT = 65
+TOP_PADDING = 85
+BOTTOM_PADDING = 35
+
+HEIGHT = TOP_PADDING + len(ranked) * ROW_HEIGHT + BOTTOM_PADDING
 
 parts = [
     f'<svg xmlns="http://www.w3.org/2000/svg" '
