@@ -1,29 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="846" height="348" viewBox="0 0 846 348">
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="510" viewBox="0 0 846 510">
 <rect width="100%" height="100%" rx="12" fill="#0D1117"/>
 <text x="28" y="35" fill="#A78BFA" font-size="13" font-family="monospace" letter-spacing="2">LANGUAGES</text>
 <text x="818" y="35" text-anchor="end" fill="#8B949E" font-size="11" font-family="monospace">11 PUBLIC SOURCE REPOSITORIES</text>
-<text x="28" y="76" fill="#C9D1D9" font-size="14" font-family="Arial">JavaScript</text>
-<text x="818" y="76" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">81.5%</text>
-<rect x="28" y="86" width="790" height="7" rx="3.5" fill="#30363D"/>
-<rect x="28" y="86" width="643.66" height="7" rx="3.5" fill="#f1e05a"/>
-<text x="28" y="119" fill="#C9D1D9" font-size="14" font-family="Arial">CSS</text>
-<text x="818" y="119" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">9.6%</text>
-<rect x="28" y="129" width="790" height="7" rx="3.5" fill="#30363D"/>
-<rect x="28" y="129" width="75.82" height="7" rx="3.5" fill="#663399"/>
-<text x="28" y="162" fill="#C9D1D9" font-size="14" font-family="Arial">HTML</text>
-<text x="818" y="162" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">7.3%</text>
-<rect x="28" y="172" width="790" height="7" rx="3.5" fill="#30363D"/>
-<rect x="28" y="172" width="57.98" height="7" rx="3.5" fill="#e34c26"/>
-<text x="28" y="205" fill="#C9D1D9" font-size="14" font-family="Arial">PLpgSQL</text>
-<text x="818" y="205" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">1.0%</text>
-<rect x="28" y="215" width="790" height="7" rx="3.5" fill="#30363D"/>
-<rect x="28" y="215" width="7.71" height="7" rx="3.5" fill="#336790"/>
-<text x="28" y="248" fill="#C9D1D9" font-size="14" font-family="Arial">Python</text>
-<text x="818" y="248" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">0.4%</text>
-<rect x="28" y="258" width="790" height="7" rx="3.5" fill="#30363D"/>
-<rect x="28" y="258" width="3.27" height="7" rx="3.5" fill="#3572A5"/>
-<text x="28" y="291" fill="#C9D1D9" font-size="14" font-family="Arial">C++</text>
-<text x="818" y="291" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">0.2%</text>
-<rect x="28" y="301" width="790" height="7" rx="3.5" fill="#30363D"/>
-<rect x="28" y="301" width="1.56" height="7" rx="3.5" fill="#f34b7d"/>
+<text x="28" y="85" fill="#C9D1D9" font-size="14" font-family="Arial">JavaScript</text>
+<text x="818" y="85" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">81.5%</text>
+<rect x="28" y="97" width="790" height="10" rx="3.5" fill="#30363D"/>
+<rect x="28" y="95" width="643.66" height="10" rx="3.5" fill="#f1e05a"/>
+<text x="28" y="150" fill="#C9D1D9" font-size="14" font-family="Arial">CSS</text>
+<text x="818" y="150" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">9.6%</text>
+<rect x="28" y="162" width="790" height="10" rx="3.5" fill="#30363D"/>
+<rect x="28" y="160" width="75.82" height="10" rx="3.5" fill="#663399"/>
+<text x="28" y="215" fill="#C9D1D9" font-size="14" font-family="Arial">HTML</text>
+<text x="818" y="215" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">7.3%</text>
+<rect x="28" y="227" width="790" height="10" rx="3.5" fill="#30363D"/>
+<rect x="28" y="225" width="57.98" height="10" rx="3.5" fill="#e34c26"/>
+<text x="28" y="280" fill="#C9D1D9" font-size="14" font-family="Arial">PLpgSQL</text>
+<text x="818" y="280" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">1.0%</text>
+<rect x="28" y="292" width="790" height="10" rx="3.5" fill="#30363D"/>
+<rect x="28" y="290" width="7.71" height="10" rx="3.5" fill="#336790"/>
+<text x="28" y="345" fill="#C9D1D9" font-size="14" font-family="Arial">Python</text>
+<text x="818" y="345" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">0.4%</text>
+<rect x="28" y="357" width="790" height="10" rx="3.5" fill="#30363D"/>
+<rect x="28" y="355" width="3.27" height="10" rx="3.5" fill="#3572A5"/>
+<text x="28" y="410" fill="#C9D1D9" font-size="14" font-family="Arial">C++</text>
+<text x="818" y="410" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">0.2%</text>
+<rect x="28" y="422" width="790" height="10" rx="3.5" fill="#30363D"/>
+<rect x="28" y="420" width="1.56" height="10" rx="3.5" fill="#f34b7d"/>
 </svg>
