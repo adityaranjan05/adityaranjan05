@@ -1,11 +1,12 @@
-
 <!-- ==================== HEADER ==================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0D1117,50:30105E,100:00E5FF&text=ADITYA%20RANJAN%20SINHA&fontColor=FFFFFF&fontSize=38&fontAlignY=38&animation=twinkling&desc=ENGINEERING%20IDEAS%20INTO%20REALITY&descAlignY=60&descSize=14" width="100%" />
+<img src="./assets/lumos-header.svg" width="100%" alt="Aditya Ranjan Sinha — Lumos Header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Computer+Science+Undergraduate;Frontend+Developer;Exploring+Backend+Development;Building+Projects+and+Learning+Every+Day" alt="Typing SVG" />
+<br/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=D4AF37&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate;Frontend+Developer+%7C+React+%26+JavaScript;Exploring+Backend+Development;I+Solemnly+Swear+I+Am+Up+to+Good+Code" alt="Typing SVG" />
 
 </div>
 
@@ -13,17 +14,16 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00E5FF)](https://adityaranjansinha.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](https://www.linkedin.com/in/adityaranjansinha/)
-[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=9D4EDD)](https://github.com/adityaranjan05)
-[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00E5FF)](mailto:aditya.ranjan.cs@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=D4AF37)](https://adityaranjansinha.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/adityaranjansinha/)
+[![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=F8E7B2)](https://github.com/adityaranjan05)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=D4AF37)](mailto:aditya.ranjan.cs@gmail.com)
 [![LeetCode](https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/adityaranjan05/)
-<img src="https://komarev.com/ghpvc/?username=adityaranjan05&label=PROFILE+VIEWS&color=9D4EDD&style=for-the-badge" alt="Profile Views" />
-
+<img src="https://komarev.com/ghpvc/?username=adityaranjan05&label=PROFILE+VIEWS&color=740001&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
----
+<img src="./assets/snitch-divider.svg" width="100%" alt="Golden Snitch Divider" />
 
 <!-- ==================== ABOUT ME ==================== -->
 
@@ -50,7 +50,7 @@ currently:
 goal: Become a better engineer by building and contributing.
 ```
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A0E17,100:D4AF37&height=2" width="100%" />
 
 <!-- ==================== TECH STACK ==================== -->
 
@@ -72,7 +72,7 @@ goal: Become a better engineer by building and contributing.
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A0E17,100:D4AF37&height=2" width="100%" />
 
 <!-- ==================== PROJECTS ==================== -->
 
@@ -137,7 +137,7 @@ A web application that searches GitHub users and displays profile information us
 **Tech Stack**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-0D1117?style=flat&logo=javascript&logoColor=F7DF1E)
-![GitHub API](https://img.shields.io/badge/GitHub_API-0D1117?style=flat&logo=github&logoColor=9D4EDD)
+![GitHub API](https://img.shields.io/badge/GitHub_API-0D1117?style=flat&logo=github&logoColor=D4AF37)
 ![CSS](https://img.shields.io/badge/CSS-0D1117?style=flat&logo=css3&logoColor=1572B6)
 
 [Live Demo](https://github-profile-search-app-mu.vercel.app/)
@@ -146,7 +146,7 @@ A web application that searches GitHub users and displays profile information us
 </tr>
 </table>
 
----
+<img src="./assets/marauder-divider.svg" width="100%" alt="Marauder's Map Footsteps Divider" />
 
 <!-- ==================== GITHUB ANALYTICS ==================== -->
 
@@ -182,7 +182,7 @@ A web application that searches GitHub users and displays profile information us
   />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A0E17,100:D4AF37&height=2" width="100%" />
 
 <!-- ==================== CURRENT FOCUS ==================== -->
 
@@ -196,7 +196,7 @@ A web application that searches GitHub users and displays profile information us
 | Open Source | Exploring meaningful contributions |
 | Projects | Building practical software projects |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A0E17,100:D4AF37&height=2" width="100%" />
 
 <!-- ==================== CONNECT ==================== -->
 
@@ -206,16 +206,24 @@ A web application that searches GitHub users and displays profile information us
 
 I'm always interested in connecting with developers, collaborating on projects, and learning from the community.
 
-[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=00E5FF)](https://adityaranjansinha.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](https://www.linkedin.com/in/adityaranjansinha/)
-[![Email](https://img.shields.io/badge/Send_Me_an_Email-0D1117?style=for-the-badge&logo=gmail&logoColor=9D4EDD)](mailto:aditya.ranjan.cs@gmail.com)
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=D4AF37)](https://adityaranjansinha.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/adityaranjansinha/)
+[![Email](https://img.shields.io/badge/Send_Me_an_Email-0D1117?style=for-the-badge&logo=gmail&logoColor=F8E7B2)](mailto:aditya.ranjan.cs@gmail.com)
+
+<br/>
+
+> *"It does not do to dwell on dreams and forget to build."*
 
 </div>
+
+<img src="./assets/marauder-divider.svg" width="100%" alt="Marauder's Map Footsteps" />
 
 <!-- ==================== FOOTER ==================== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:00E5FF,50:30105E,100:0D1117" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:D4AF37,50:4A0E17,100:0D1117" width="100%" />
 
 </div>
