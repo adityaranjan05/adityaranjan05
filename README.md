@@ -76,6 +76,7 @@ goal: Become a better engineer by building and contributing.
 
 <!-- ==================== PROJECTS ==================== -->
 
+<!--
 ## `> featured_projects`
 
 <table>
@@ -147,9 +148,11 @@ A web application that searches GitHub users and displays profile information us
 </table>
 
 <img src="./assets/marauder-divider.svg" width="100%" alt="Marauder's Map Footsteps Divider" />
+-->
 
 <!-- ==================== GITHUB ANALYTICS ==================== -->
 
+<!--
 ## `> github_analytics`
 
 <h2 align="center">GitHub Overview</h2>
@@ -183,9 +186,11 @@ A web application that searches GitHub users and displays profile information us
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A0E17,100:D4AF37&height=2" width="100%" />
+-->
 
 <!-- ==================== CURRENT FOCUS ==================== -->
 
+<!--
 ## `> current_objectives`
 
 | Area | Focus |
@@ -197,6 +202,7 @@ A web application that searches GitHub users and displays profile information us
 | Projects | Building practical software projects |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:4A0E17,100:D4AF37&height=2" width="100%" />
+-->
 
 <!-- ==================== CONNECT ==================== -->
 
