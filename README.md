@@ -212,13 +212,9 @@ A web application that searches GitHub users and displays profile information us
 
 I'm always interested in connecting with developers, collaborating on projects, and learning from the community.
 
-<br/>
-
 [![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=D4AF37)](https://adityaranjansinha.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=D4AF37)](https://www.linkedin.com/in/adityaranjansinha/)
 [![Email](https://img.shields.io/badge/Send_Me_an_Email-0D1117?style=for-the-badge&logo=gmail&logoColor=F8E7B2)](mailto:aditya.ranjan.cs@gmail.com)
-
-<br/>
 
 > *"It does not do to dwell on dreams and forget to build."*
 
