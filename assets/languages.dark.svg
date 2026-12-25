@@ -5,15 +5,15 @@
 <text x="28" y="85" fill="#C9D1D9" font-size="14" font-family="Arial">JavaScript</text>
 <text x="818" y="85" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">84.0%</text>
 <rect x="28" y="97" width="790" height="10" rx="3.5" fill="#30363D"/>
-<rect x="28" y="95" width="663.72" height="10" rx="3.5" fill="#f1e05a"/>
+<rect x="28" y="95" width="663.75" height="10" rx="3.5" fill="#f1e05a"/>
 <text x="28" y="150" fill="#C9D1D9" font-size="14" font-family="Arial">CSS</text>
 <text x="818" y="150" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">7.6%</text>
 <rect x="28" y="162" width="790" height="10" rx="3.5" fill="#30363D"/>
-<rect x="28" y="160" width="60.03" height="10" rx="3.5" fill="#663399"/>
+<rect x="28" y="160" width="60.02" height="10" rx="3.5" fill="#663399"/>
 <text x="28" y="215" fill="#C9D1D9" font-size="14" font-family="Arial">HTML</text>
 <text x="818" y="215" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">5.4%</text>
 <rect x="28" y="227" width="790" height="10" rx="3.5" fill="#30363D"/>
-<rect x="28" y="225" width="42.34" height="10" rx="3.5" fill="#e34c26"/>
+<rect x="28" y="225" width="42.33" height="10" rx="3.5" fill="#e34c26"/>
 <text x="28" y="280" fill="#C9D1D9" font-size="14" font-family="Arial">C++</text>
 <text x="818" y="280" text-anchor="end" fill="#8B949E" font-size="13" font-family="monospace">0.9%</text>
 <rect x="28" y="292" width="790" height="10" rx="3.5" fill="#30363D"/>
